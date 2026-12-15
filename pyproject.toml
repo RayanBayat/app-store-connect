@@ -9,7 +9,7 @@ requires-python = ">=3.12"
 # Pinned EXACTLY (==) so a new upstream release cannot reach users until the maintainer has
 # reviewed it and cut a release (see MAINTENANCE.md). Dependabot opens PRs to move the pins.
 dependencies = [
-    "cryptography==50.0.2",
+    "cryptography==51.0.1",
     "httpx==0.28.1",
     "mcp==2.3.0",
     "pyjwt[crypto]==2.15.1",
